@@ -7,6 +7,7 @@ Créer un interpréteur d'un langage s'inspirant de la **syntaxe de base** d'[EC
 * déclarations et appels de fonctions (avec ou sans arguments)
 * boucles ``while``
 * instructions ``console.log`` permettant le *print*
+* opérateur comparaisons (<> == !=)
 
 Par exemple :
 ```js
